@@ -264,7 +264,6 @@ Desenvolvido pela equipe MAKKO como parte do Trabalho de Conclusão de Curso (TC
 | Kauan | Engenheiro de QA & Auxiliar Frontend |
 | Maysa | Scrum Master |
 | Emanuelle | Redatora Técnica & Auxiliar Backend |
-| Gustavo | Engenheiro de Dados |
 
 ## Sobre a MAKKO
 
